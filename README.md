@@ -132,6 +132,7 @@ create_bingo_cards(
     header_color: str = "#4A90D9",
     cell_color: str = "#FFFFFF",
     header_text_color: str = "#FFFFFF",
+    table_header: bool = False # Include column header row
 )
 ```
 
