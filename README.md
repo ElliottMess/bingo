@@ -2,6 +2,8 @@
 
 A Python script to generate printable bingo cards with custom phrases. Each card is randomly generated.
 
+**English** | [Français](README.fr.md)
+
 ## Features
 
 - **Custom phrases** from CSV file or Python list
